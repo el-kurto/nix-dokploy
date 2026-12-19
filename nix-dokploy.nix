@@ -147,7 +147,7 @@ in {
 
     image = lib.mkOption {
       type = lib.types.str;
-      default = "dokploy/dokploy:v0.31.4";
+      default = "dokploy/dokploy:v0.31.13";
       description = ''
         Dokploy Docker image to use.
       '';

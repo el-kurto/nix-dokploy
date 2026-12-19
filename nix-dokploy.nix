@@ -147,7 +147,7 @@ in {
 
     image = lib.mkOption {
       type = lib.types.str;
-      default = "dokploy/dokploy:v0.31.4";
+      default = "dokploy/dokploy:v0.31.13";
       description = ''
         Dokploy Docker image to use.
       '';
@@ -210,7 +210,7 @@ in {
     traefik = {
       image = lib.mkOption {
         type = lib.types.str;
-        default = "traefik:v3.7.20";
+        default = "traefik:v3.8.3";
         description = ''
           Traefik Docker image to use.
         '';

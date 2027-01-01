@@ -1,5 +1,13 @@
 # nix-dokploy
 
+> [!WARNING]
+> **Maintainer wanted.** I no longer use Dokploy, so this module isn't actively
+> maintained. The pinned Dokploy and Traefik versions will fall behind, including
+> on security fixes. Until someone takes over, watch upstream releases yourself and
+> override `services.dokploy.image` and `services.dokploy.traefik.image` as needed.
+>
+> Interested in taking over? Reply on [#30](https://github.com/el-kurto/nix-dokploy/issues/30).
+
 [![Build](https://github.com/el-kurto/nix-dokploy/actions/workflows/build.yml/badge.svg)](https://github.com/el-kurto/nix-dokploy/actions/workflows/build.yml)
 
 A NixOS module that runs [Dokploy](https://dokploy.com/) using declarative systemd units.

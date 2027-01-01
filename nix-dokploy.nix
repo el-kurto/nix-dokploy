@@ -336,6 +336,20 @@ in {
   };
 
   config = lib.mkIf cfg.enable {
+    warnings = [
+      ''
+        nix-dokploy is looking for a new maintainer and is not actively
+        maintained. Its default Dokploy and Traefik versions will fall behind,
+        including on security fixes.
+
+        Until someone takes over, watch upstream releases yourself and override
+        services.dokploy.image and services.dokploy.traefik.image as needed.
+
+        Status, or to volunteer:
+        https://github.com/el-kurto/nix-dokploy/issues/30
+      ''
+    ];
+
     assertions = [
       {
         assertion = cfg.port == null || builtins.match "[0-9]+:[0-9]+" cfg.port != null;
